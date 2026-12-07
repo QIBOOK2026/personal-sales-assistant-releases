@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.5.34",
-  "title": "Salesflow v0.5.34",
-  "notes": "基础功能继续可用。销售管理的五项功能支持在设置中输入升级码开通。; 更新微信好友助手的备注组合、排序和验证语字数显示。; 授权服务迁移到新版地址。",
+  "version": "0.5.35",
+  "title": "Salesflow v0.5.35",
+  "notes": "多地区采集的省份选择改为弹窗内抽屉; 整理采集结果和本地线索库的批量操作与表格布局",
   "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.0/personal-sales-assistant-v0.5.0-licensed-customer-shell.zip",
   "asset_name": "personal-sales-assistant-v0.5.0-licensed-customer-shell.zip",
   "size": 210349655,
   "sha256": "1ccce25f3e5263f5e51970f06441ca1a18f010367813bb0cd9deabcb2e46ea57",
-  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.34",
+  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.35",
   "component": {
     "runtime_api": 1,
-    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.34/personal-sales-assistant-v0.5.34-app-component.zip",
-    "asset_name": "personal-sales-assistant-v0.5.34-app-component.zip",
-    "size": 22198791,
-    "sha256": "bf019c68af6fad77c96123103f2a42958a826350362d8742526744bcbfc33b83"
+    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.35/personal-sales-assistant-v0.5.35-app-component.zip",
+    "asset_name": "personal-sales-assistant-v0.5.35-app-component.zip",
+    "size": 22207929,
+    "sha256": "599523bc4fc1f71b9558ba77477db411a4b8e7c9a014a304f9e6d599ae504af6"
   }
 }
