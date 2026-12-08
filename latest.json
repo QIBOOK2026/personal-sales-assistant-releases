@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.5.35",
-  "title": "Salesflow v0.5.35",
-  "notes": "多地区采集的省份选择改为弹窗内抽屉; 整理采集结果和本地线索库的批量操作与表格布局",
+  "version": "0.5.36",
+  "title": "Salesflow v0.5.36",
+  "notes": "微信好友助手新增逐人间隔、批次大小和批次间隔; 按已发送的好友申请累计批次，停止会取消等待续跑; 后台检查更新失败只写日志，手动检查失败显示简短提示",
   "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.0/personal-sales-assistant-v0.5.0-licensed-customer-shell.zip",
   "asset_name": "personal-sales-assistant-v0.5.0-licensed-customer-shell.zip",
   "size": 210349655,
   "sha256": "1ccce25f3e5263f5e51970f06441ca1a18f010367813bb0cd9deabcb2e46ea57",
-  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.35",
+  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.36",
   "component": {
     "runtime_api": 1,
-    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.35/personal-sales-assistant-v0.5.35-app-component.zip",
-    "asset_name": "personal-sales-assistant-v0.5.35-app-component.zip",
-    "size": 22207929,
-    "sha256": "599523bc4fc1f71b9558ba77477db411a4b8e7c9a014a304f9e6d599ae504af6"
+    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.36/personal-sales-assistant-v0.5.36-app-component.zip",
+    "asset_name": "personal-sales-assistant-v0.5.36-app-component.zip",
+    "size": 22209663,
+    "sha256": "6bde777cfcd2d6e491f7d52cf3a221be7a786ef4c595afc0e50c33323c70ed62"
   }
 }
