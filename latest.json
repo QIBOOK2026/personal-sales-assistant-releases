@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.5.36",
-  "title": "Salesflow v0.5.36",
-  "notes": "微信好友助手新增逐人间隔、批次大小和批次间隔; 按已发送的好友申请累计批次，停止会取消等待续跑; 后台检查更新失败只写日志，手动检查失败显示简短提示",
+  "version": "0.5.37",
+  "title": "Salesflow v0.5.37",
+  "notes": "微信群添加可通过微信界面逐个打开好友申请，支持记录处理结果和快速续跑，无需接入微信数据库。; 微信群添加页可单独设置备注、验证语、朋友权限和发送方式。; 微信好友助手的线索库操作按钮与右侧标签页对齐到同一行。",
   "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.0/personal-sales-assistant-v0.5.0-licensed-customer-shell.zip",
   "asset_name": "personal-sales-assistant-v0.5.0-licensed-customer-shell.zip",
   "size": 210349655,
   "sha256": "1ccce25f3e5263f5e51970f06441ca1a18f010367813bb0cd9deabcb2e46ea57",
-  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.36",
+  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.37",
   "component": {
     "runtime_api": 1,
-    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.36/personal-sales-assistant-v0.5.36-app-component.zip",
-    "asset_name": "personal-sales-assistant-v0.5.36-app-component.zip",
-    "size": 22209663,
-    "sha256": "6bde777cfcd2d6e491f7d52cf3a221be7a786ef4c595afc0e50c33323c70ed62"
+    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.37/personal-sales-assistant-v0.5.37-app-component.zip",
+    "asset_name": "personal-sales-assistant-v0.5.37-app-component.zip",
+    "size": 22245467,
+    "sha256": "8286658729e081ffa77347cce9d26631c8c1caa303e73bd75e915c91cd7f951b"
   }
 }
