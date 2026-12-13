@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "title": "SalesFlow v0.5.41",
-  "version": "0.5.41",
-  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.41",
-  "notes": "工作台新增分时段统计、今日待办筛选和按批次继续任务。微信好友助手的线索库和群聊两种添加方式均显示任务进度。继续好友任务无需连接微信聊天数据库，未开通销售管理时隐藏待连接提示。",
-  "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.41/personal-sales-assistant-v0.5.41-licensed-customer-shell.zip",
-  "asset_name": "personal-sales-assistant-v0.5.41-licensed-customer-shell.zip",
-  "size": 216226008,
-  "sha256": "f781a636ce748b6f1cfdaebbc1d39660a5b5a0d325b40ff5d68f8f39b657ae35",
+  "title": "SalesFlow v0.5.42",
+  "version": "0.5.42",
+  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.42",
+  "notes": "修复工作台继续好友任务时因微信账号不同而无法启动的问题。线索库和群好友任务遇到账号不一致时，可选择用当前微信继续，进度仍归原任务。连续添加线索时检测到账号变化会暂停。销售管理保留账号隔离。",
+  "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.42/personal-sales-assistant-v0.5.42-licensed-customer-shell.zip",
+  "asset_name": "personal-sales-assistant-v0.5.42-licensed-customer-shell.zip",
+  "size": 216228064,
+  "sha256": "101a8d711590ac4c19c90885c3b36c9574385439ed8e3ea77d1c9614f6b4e0f1",
   "component": {
     "runtime_api": 1,
-    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.41/personal-sales-assistant-v0.5.41-app-component.zip",
-    "asset_name": "personal-sales-assistant-v0.5.41-app-component.zip",
-    "size": 23298016,
-    "sha256": "ca2cf8459fc376d98d30518e20752b67ab49b4fb31b5207e3d73a7ad30440182"
+    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.42/personal-sales-assistant-v0.5.42-app-component.zip",
+    "asset_name": "personal-sales-assistant-v0.5.42-app-component.zip",
+    "size": 23300072,
+    "sha256": "fa4126827b834788f8c17bc81fe5f5cb109ee8f4346d2ae8b629287a7acd7385"
   }
 }
