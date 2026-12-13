@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.5.38",
-  "title": "Salesflow v0.5.38",
-  "notes": "微信群好友申请支持手动展开成员列表，页面显示操作提示。；群好友记录新增群内序号，快速续跑按序号定位，结果待确认时可选择从当前位或下一位继续。；群选择器在按钮下方展开，展开时表格留在原位。可清空所选群的本地记录和断点。；微信昵称无法可靠识别时略过昵称备注。申请窗口位置变化时重新定位输入框。",
-  "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.0/personal-sales-assistant-v0.5.0-licensed-customer-shell.zip",
-  "asset_name": "personal-sales-assistant-v0.5.0-licensed-customer-shell.zip",
-  "size": 210349655,
-  "sha256": "1ccce25f3e5263f5e51970f06441ca1a18f010367813bb0cd9deabcb2e46ea57",
-  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.38",
+  "title": "SalesFlow v0.5.40",
+  "version": "0.5.40",
+  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.40",
+  "notes": "更新检查和下载优先使用 CNB，遇到连接失败、下载不完整或校验失败时自动切换至 GitHub。地图采集显示中文错误原因与处理建议，日额度用完后停止采集并保留已有结果。",
+  "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.40/personal-sales-assistant-v0.5.40-licensed-customer-shell.zip",
+  "asset_name": "personal-sales-assistant-v0.5.40-licensed-customer-shell.zip",
+  "size": 216200935,
+  "sha256": "ad4ef27b3aa228b2df96ca27715b96eff0f8b3c9fab0284a1236c0c459fcc522",
   "component": {
     "runtime_api": 1,
-    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.38/personal-sales-assistant-v0.5.38-app-component.zip",
-    "asset_name": "personal-sales-assistant-v0.5.38-app-component.zip",
-    "size": 22247512,
-    "sha256": "b95011ce68b225b93519a1ef5ece2ee5698f8a9e0f70ce6bbf6e4fcd0e4dfead"
+    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.40/personal-sales-assistant-v0.5.40-app-component.zip",
+    "asset_name": "personal-sales-assistant-v0.5.40-app-component.zip",
+    "size": 23272943,
+    "sha256": "29c7cf6cf92484ea5dae34e5bedd4c502b3dd19985bef09669a7bacd5cc751b1"
   }
 }
