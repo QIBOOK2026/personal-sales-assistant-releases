@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.5.44",
-  "title": "SalesFlow v0.5.44",
-  "notes": "新增透明启动动画，加载期间显示 SalesFlow 标志和启动状态，主界面就绪即退出。; 统一窗口标题、激活页和界面提示中的 SalesFlow 品牌名称。",
+  "version": "0.5.45",
+  "title": "SalesFlow v0.5.45",
+  "notes": "微信好友助手按识别到的「添加到通讯录」文字中心点击，取消连续位置和像素一致性检查。填写微信备注或追加手机号后直接继续，不再因备注识别差异反复填写或中断。",
   "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.43/personal-sales-assistant-v0.5.43-licensed-customer-shell.zip",
   "asset_name": "personal-sales-assistant-v0.5.43-licensed-customer-shell.zip",
   "size": 216232917,
   "sha256": "a4e0d5e4717416a4070cd3447c1a5e2021eb82e602758f18800a9795d19d8ac3",
-  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.44",
+  "release_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/tag/v0.5.45",
   "component": {
     "runtime_api": 1,
-    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.44/personal-sales-assistant-v0.5.44-app-component.zip",
-    "asset_name": "personal-sales-assistant-v0.5.44-app-component.zip",
-    "size": 23313706,
-    "sha256": "e030e74d1fc24edd51eaafbc250d8aefb4ea854714f8cb5f7170b9ac82723a48"
+    "download_url": "https://github.com/QIBOOK2026/personal-sales-assistant-releases/releases/download/v0.5.45/personal-sales-assistant-v0.5.45-app-component.zip",
+    "asset_name": "personal-sales-assistant-v0.5.45-app-component.zip",
+    "size": 23310193,
+    "sha256": "eb3fd2ab53cf9bd19124f46812f53c3bc0e87c0324bb6e50bb9c19b9cc5ea957"
   }
 }
